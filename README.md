@@ -29,3 +29,19 @@ dominant = dominant_landuse(districts, landuse, "category")
 - calculate_landuse_area() - расчет площади участков
 - landuse_share_by_district() - доли категорий по районам
 - dominant_landuse() - доминирующая категория для района
+
+## Структура проекта
+- `src/landuse_lib/__init__.py` - публичный API библиотеки
+- `src/landuse_lib/exceptions.py` - пользовательские исключения
+- `src/landuse_lib/core/landuse_analyzer.py` - основные функции анализа
+- `src/landuse_lib/services/geo_processor.py` - геопространственные операции
+- `src/landuse_lib/utils/validators.py` - валидация входных данных
+
+## Исключения
+
+Библиотека определяет следующие исключения:
+- LandUseLibraryError - базовое исключение
+- EmptyGeoDataFrameError - пустой GeoDataFrame
+- CRSMismatchError - несовпадение систем координат
+- InvalidColumnError - отсутствие колонки
+- NoOverlapError - нет пространственного пересечения
